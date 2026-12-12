@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "keys": [
+    {
+      "key_id": "2026-12",
+      "alg": "Ed25519",
+      "public_key": "KrvVBSDz9k-wtx-c3PosWEXdBYHkUiUAyqekSO9QaVA",
+      "active_from": "2026-12-11",
+      "active_until": null
+    }
+  ]
+}
